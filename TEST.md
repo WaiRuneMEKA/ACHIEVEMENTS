@@ -1,0 +1,1 @@
+- test tag v1.0.0 with cmd while using pr
